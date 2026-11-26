@@ -7,7 +7,7 @@
             <div class="row about-details">
                 {% for topics in site.posterTopicsRows %}
                 <div class="col-md-3 col-sm-6 col-xs-6">  
-                    <img loading="lazy" class="img-circle" src="{{ site.baseurl }}/img/poster/{{ topics.image }}" height="128" width="128" alt="{{ about.title }}">
+                    <img loading="lazy" class="img-circle" src="{{ site.baseurl }}/img/poster/{{ topics.image }}" height="128" width="128" alt="">
                     <p>{{ topics.title }}</p>
                 </div>
                 {% assign checkXs = forloop.index | modulo:2 %}

@@ -1,12 +1,5 @@
 (function($) {
     $(document).ready(function() {
-        $(window).load(function() {
-            $('#st-container').removeClass('disable-scrolling');
-            $('#loading-animation').fadeOut();
-            $('#preloader').delay(350).fadeOut(800);
-            equalheight('.same-height');
-            updateScheduleTabsPosition();
-        });
 
         var getVisibleTrackHeader = function() {
             return $('.schedule-panel:visible .track-header').first();
@@ -350,6 +343,20 @@
             location.hash = $(this).attr('id');
         });
 
+        // jQuery 3 removed .load(); also, ready runs asynchronously, so the window
+        // may already have loaded by the time we get here.
+        var onWindowLoad = function() {
+            $('#st-container').removeClass('disable-scrolling');
+            $('#loading-animation').fadeOut();
+            $('#preloader').delay(350).fadeOut(800);
+            equalheight('.same-height');
+            updateScheduleTabsPosition();
+        };
+        if (document.readyState === 'complete') {
+            onWindowLoad();
+        } else {
+            $(window).on('load', onWindowLoad);
+        }
     });
 
 })(jQuery);

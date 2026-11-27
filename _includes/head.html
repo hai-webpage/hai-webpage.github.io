@@ -6,7 +6,7 @@
     <meta name="author" content="Ricardo Shirota Filho, A*STAR IHPC">
     <meta name="description" content="{{ site.description }}">
     <meta name="keywords" content="{{ site.metaKeywords }}">
-    <meta name="google-site-verification" content="{{ site.siteVerification }}" />
+    {% if site.siteVerification %}<meta name="google-site-verification" content="{{ site.siteVerification }}" />{% endif %}
     <link rel="canonical" href="{{ page.url | absolute_url }}">
 
     <!-- Open Graph / Twitter -->

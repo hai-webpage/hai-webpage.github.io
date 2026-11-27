@@ -38,7 +38,7 @@ Work through this when starting a new edition from a copy of the previous one.
 - [ ] `_config.yml`: `email` and `organizer*` fields, if they changed.
 
 ### 2. Images and media
-- [ ] Replace the hero image (`heroImage`, in `img/sections-background/`) and update `socialImage` / `socialImageSrcGooglePlus`, which should point to the same file or a 1200x630 share image.
+- [ ] Replace the hero image (`heroImage`, in `img/sections-background/`) and update `socialImage`, which should point to the same file or a 1200x630 share image.
 - [ ] Update `gohPhoto`, `gohName`, `gohTitle`, `gohDesignation` (or remove `goh.html` from `index.html`).
 - [ ] Replace the highlights video in `assets/` and update `highlightsVideo`, `highlightsTitle`, `highlightsDescription`. The include is `_includes/2025highlights.html`; rename it (and its reference in `index.html`) to the current year or something generic.
 - [ ] Refresh `statisticTitle` and `statisticBlock` numbers.

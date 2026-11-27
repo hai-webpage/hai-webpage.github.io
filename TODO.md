@@ -65,4 +65,8 @@ Chinese search engines.
 - [ ] Refresh link previews (LinkedIn Post Inspector, Facebook Sharing Debugger).
 - [ ] Verify `healthsymposium.ai` at the GitHub organisation level (Pages domain
       verification, TXT record) to prevent subdomain takeover.
-- [ ] Add valid Event structured data (JSON-LD) for 2027.
+- [x] Add valid Event structured data (JSON-LD) for 2027 (`_includes/event-jsonld.html`,
+      driven by `eventStartDate`, `eventEndDate`, `eventVenueAddress` in `_config.yml`).
+- [x] Venue street address and postal code in `_config.yml` confirmed correct.
+- [ ] Run the live homepage through Google's Rich Results Test.
+- [ ] Once registration opens, add an `offers` block (URL, price, availability) to the JSON-LD.

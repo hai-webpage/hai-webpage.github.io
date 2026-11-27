@@ -59,6 +59,15 @@ heroImage: "HAI26 Website Masthead.png"
 heroTitle: "4th Annual<br>Healthcare AI Symposium<br>2027"
 eventVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
 eventDate: "Singapore, 15-17 July 2027"
+# Machine-readable event data (used for schema.org JSON-LD in _includes/event-jsonld.html).
+# Dates are ISO 8601 (YYYY-MM-DD). Keep in sync with eventDate and eventVenue above.
+eventStartDate: "2027-07-15"
+eventEndDate: "2027-07-17"
+eventVenueAddress:
+  street: "392 Havelock Road"
+  locality: "Singapore"
+  postalCode: "169663"
+  country: "SG"
 #heroButtons:
 # - {link: "https://a-star-engagementportal.glueup.com/event/162425/register/", text: "Register Now"}
 

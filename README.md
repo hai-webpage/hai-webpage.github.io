@@ -57,7 +57,7 @@ Work through this when starting a new edition from a copy of the previous one.
 
 ### 5. Search and sharing
 - [ ] Check `<title>`, `og:*` tags and the canonical URL on a built page (`bundle exec jekyll build`, then look at `_site/index.html`).
-- [ ] The 2026 site has no structured data. Add valid `schema.org` Event JSON-LD (dates, venue address, organizer) to `_layouts/default.html` if wanted, and validate it with Google's Rich Results Test.
+- [ ] Update `eventStartDate`, `eventEndDate` and `eventVenueAddress` in `_config.yml`; they feed the Event JSON-LD in `_includes/event-jsonld.html`. Validate with Google's Rich Results Test.
 - [ ] After deploying, refresh link previews with the LinkedIn Post Inspector and Facebook Sharing Debugger.
 
 ### 6. Archiving the previous edition

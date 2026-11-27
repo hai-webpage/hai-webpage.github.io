@@ -1,0 +1,36 @@
+{% comment %}
+  schema.org Event structured data (JSON-LD), built from _config.yml.
+  Validate with Google's Rich Results Test after changing dates or venue.
+{% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": {{ site.title | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "startDate": {{ site.eventStartDate | jsonify }},
+  "endDate": {{ site.eventEndDate | jsonify }},
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "url": {{ "/" | absolute_url | jsonify }},
+  "image": [{{ site.socialImage | uri_escape | absolute_url | jsonify }}],
+  "location": {
+    "@type": "Place",
+    "name": {{ site.eventVenue | jsonify }},
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": {{ site.eventVenueAddress.street | jsonify }},
+      "addressLocality": {{ site.eventVenueAddress.locality | jsonify }},
+      "postalCode": {{ site.eventVenueAddress.postalCode | jsonify }},
+      "addressCountry": {{ site.eventVenueAddress.country | jsonify }}
+    }
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": {{ site.organizerName | jsonify }},
+    "alternateName": {{ site.organizerAlternateName | jsonify }},
+    "url": {{ site.organizerLink | jsonify }},
+    "logo": {{ site.organizerLogo | absolute_url | jsonify }}
+  }
+}
+</script>

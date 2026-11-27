@@ -6801,3 +6801,60 @@ nav li a.current,nav li a:hover {
   font-size: 20px;
   margin-top: 8px
 }
+
+/* Notice banners (submissions closed / archive) */
+.notice-banner {
+  min-height: 0;
+  padding: 18px 15px;
+  background: #ffcf00;
+  color: #1a3440;
+  text-align: center;
+  border-bottom: 4px solid #1a3440
+}
+
+.notice-banner .content-wrapper {
+  height: auto
+}
+
+.notice-banner-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 400
+}
+
+.notice-banner-title {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em
+}
+
+.notice-banner a {
+  color: #1a3440;
+  font-weight: 700;
+  text-decoration: underline
+}
+
+.notice-banner-archive {
+  padding: 10px 15px;
+  background: #1a3440;
+  color: #fff;
+  border-bottom: 0
+}
+
+.notice-banner-archive .notice-banner-inner,
+.notice-banner-archive .notice-banner-title {
+  font-size: 16px
+}
+
+.notice-banner-archive .notice-banner-title {
+  color: #ffcf00
+}
+
+.notice-banner-archive a {
+  color: #fff
+}

@@ -18,6 +18,12 @@ url: "https://healthsymposium.ai"
 #googleAnalyticsSiteUrl: "healthsymposium.ai"
 #siteVerification: ""
 
+# Archive mode: set archived: true to show a banner on every page
+archived: false
+archiveNoticeText: "This is the archive of the Healthcare AI Symposium 2026."
+archiveUrl: ""
+archiveLinkText: "Visit the current edition"
+
 # Organizer Info
 organizerName: "A*STAR IAIC"
 organizerAlternateName: "Institute of Advanced Intelligence and Computing"

@@ -1,0 +1,13 @@
+{% if site.archived %}
+<!-- Begin Archive Banner -->
+<div id="archive-banner" class="notice-banner notice-banner-archive" role="status">
+    <div class="notice-banner-inner">
+        <span class="notice-banner-title">Archive</span>
+        <span class="notice-banner-text">
+            {{ site.archiveNoticeText }}
+            {% if site.archiveUrl %}<a href="{{ site.archiveUrl }}">{{ site.archiveLinkText | default: "Visit the current edition" }} &rarr;</a>{% endif %}
+        </span>
+    </div>
+</div>
+<!-- End Archive Banner -->
+{% endif %}

@@ -12,6 +12,8 @@ layout: compress
         <div class="st-pusher">
             <div class="st-content">
 
+                {% include archive-banner.html %}
+
                 {{ content }} 
 
                 {% include footer.html %}
@@ -71,7 +73,6 @@ layout: compress
     </script>
     <script src="{{ "/js/scripts.js" | prepend: site.baseurl }}"></script>
 
-    {% include schema-event.html %}
 </body>
 
 </html>

@@ -1,12 +1,12 @@
 <!-- Begin Submissions Closed Notice -->
-<section id="submissions-closed" class="about">
+<section id="submissions-closed" class="notice-banner" role="status">
     <div class="content-wrapper">
-        <div class="col-lg-8 col-lg-offset-2">
-            <div class="alert alert-warning text-center" role="status">
-                <strong>{{ include.what }} closed.</strong>
+        <div class="notice-banner-inner">
+            <span class="notice-banner-title">{{ include.what }} closed</span>
+            <span class="notice-banner-text">
                 {{ include.what }} for {{ site.title }} are no longer open.
-                For enquiries, contact <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
-            </div>
+                Enquiries: <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+            </span>
         </div>
     </div>
 </section>

@@ -25,7 +25,6 @@ and is rendered by the templates in `_includes/`.
 | `_data/partners.yml`, `organizers.yml` | Logos shown on the home page |
 | `index.html`, `programme.html`, `speakers.html`, `sponsor.html`, `pitch.html`, `poster.html` | Pages; each stacks `_includes/` sections |
 | `img/` | Images (people, logos, section backgrounds) |
-| `assets/` | Large media (the highlights video) |
 | `CNAME` | Custom domain for GitHub Pages |
 
 ## Rolling over to a new year

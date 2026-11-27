@@ -44,10 +44,13 @@ c4sponsorsUrl: "/sponsor/"
 # Navigation
 navigationLinks:
  - {permalink: "/", text: "Home"}
+ - {permalink: "/sponsor/", text: "Sponsor"}
  - {link: "https://2026.healthsymposium.ai", text: "HAI 2026"}
  - {link: "https://yimingqian889.wixsite.com/ai-health-innovation", text: "HAI 2025"}
-bottomNavigationLinks: []
-rightNavigationButtons: []
+bottomNavigationLinks:
+ - {permalink: "/sponsor/", text: "Become a sponsor"}
+rightNavigationButtons:
+ - {permalink: "/sponsor/", text: "Become a sponsor"}
 
 # Hero Block
 heroImage: "HAI26 Website Masthead.png"
@@ -61,33 +64,6 @@ eventDate: "Singapore, 15-17 July 2027"
 aboutTitle: "About HAI 2027"
 aboutDescription: "The 4th edition of the Healthcare AI (HAI) Symposium returns to Singapore from 15–17 July 2027 at the Grand Ballroom, Grand Copthorne Waterfront Hotel, convening the healthcare innovation ecosystem. Details on the programme, speakers and registration will be announced soon."
 aboutBlock: []
-
-# GOH Block
-gohImage: "goh.jpg"
-gohTitle: "HAI 2026 Guest-of-Honour"
-gohName: "Tan Kiat How"
-gohPhoto: "TanKiatHow.jpg"
-gohDesignation: "<b>Senior Minister of State</b><br>Ministry of Digital Development and Information<br>Ministry of Health"
-
-# Speaker Highlight Block
-rockstarSpeakersImage: "prizes.jpg"
-rockstarSpeakersCount: 6
-rockstarSpeakersTitle: "Speaker Highlight"
-rockstarSpeakersButtonText: "See all speakers"
-
-# 2025 highlights
-highlightsTitle: "Revisit HAI 2025"
-highlightsVideo: "HAI25highlights.mp4"
-highlightsDescription: "HAI 2025 brought together more than 250 healthcare innovators for a high-impact gathering featuring 20 expert speakers, 3 dynamic panel discussions, 19 cutting-edge tech showcases, and an inaugural Healthcare Innovation Pitch Challenge."
-
-# Statistic Block
-statisticTitle: "HAI 2026 Highlights"
-statisticBlockImage: "highlights.png"
-statisticBlock:
- - {count: "550", specialCharacter: "+", info: "attendees", detail: "from Singapore and abroad"}
- - {count: "54", specialCharacter: "", info: "speakers", detail: "including clinicians, technologists and investors"}
- - {count: "30", specialCharacter: "", info: "tech booths", detail: "showcasing healthcare innovations"}
- - {count: "6", specialCharacter: "", info: "frontier themes", detail: "from Foundation Models in Healthcare to Investing in the Future of Health AI"}
 
 # Partners Block
 organizersTitle: "Organisers"
@@ -109,116 +85,8 @@ footerBlocks:
   links:
    - {link: "mailto:Health_AI@a-star.edu.sg", text: "Health_AI@a-star.edu.sg"}
 
-# Speakers List Block
-showSessions: true
-
-# # Team Block
-# teamBlockTitle: "About us"
-# aboutUs: "Google's services have become synonymous with simple things online. Number of technological innovations and IT industries in which Google is creating new products is enormous. It's hard to get to know all of them, but realistic. This is why people have started to gather in small local groups and share their experience. Later, the following groups have been called Google Developer Groups. GDGs can take many forms -- from just a few people getting together to watch some videos, to large gatherings with demos, tech talks, hackathons and conferences."
-
-
-# Poster
-posterTitle: "HAI 2026 Call for Posters"
-posterTheme: "Designing the Future of Intelligent Health: Advancing Healthcare Through AI, MedTech, and Digital Systems"
-posterUrl: "https://form.gov.sg/6925656607d8882d42f05581"
-posterButtonText: "Submit your poster"
-posterHeroImage: "HAI25 background.jpg"
-
-# Poster About Block
-posterDescription: "We invite undergraduate, postgraduate, and doctoral students to submit posters presenting their translational research aligned with the theme<br><br>“<b>Designing the Future of Intelligent Health: Advancing Healthcare Through AI, MedTech, and Digital Systems</b>”.<br><br>This is an opportunity to share their research work and engage with researchers, clinicians, and industry leaders."
-posterTopicsTitle: "Invited Topics"
-posterTopicsRows:
- - {title: "AI-driven Diagnostics, Monitoring and Triage", image: "diagnostics.png"}
- - {title: "Agentic AI for Healthcare", image: "agentic.png"}
- - {title: "Digital Health, Clinical Informatics, and Medical Data Science", image: "digitalhealth.png"}
- - {title: "Medical Image Analysis and Computer Vision", image: "medicalimage.png"}
- - {title: "MedTech and Medical Devices", image: "medtech.png"}
- - {title: "Multimodal Learning and Foundation Models", image: "foundationmodel.png"}
- - {title: "Safety, Fairness, and Evaluation of Clinical AI Systems", image: "safety.png"}
- - {title: "Signal Processing and Physiological Measurements", image: "signalprocessing.png"}
-
-# Poster Important Dates
-posterDatesTitle: "Important Dates"
-posterDatesBlockImage: "important-dates.jpg"
-posterDatesRows:
- - {title: "Abstract Submission Deadline", date: "<s>Tuesday, 31 March 2026</s><br>Friday, 29 May 2026"}
- - {title: "Notification of Acceptance", date: "Monday, 1 June 2026"}
- - {title: "Registration Deadline", date: "Monday, 15 June 2026"}
- - {title: "Poster Session", date: "Wednesday, 8 July 2026 & Thursday, 9 July 2026"}
-
-# Poster Prizes
-posterPrizesTitle: "Attractive Cash Prizes"
-posterPrizesBlockImage: "prizes.jpg"
-posterPrizesRows:
-- {title: "Grand Prize", prize: "$3,000 SGD"}
-- {title: "Second Place", prize: "$2,000 SGD"}
-- {title: "Third Place", prize: "$1,000 SGD"}
-
-# Poster FAQ Block
-posterFaqRows:
- - {title: "Eligibility", details: "Students and researchers from all backgrounds (engineering, computer science, biomedical sciences, public health, medicine, and related fields) are encouraged to submit. Collaborative or interdisciplinary work is welcomed."}
- - {title: "Submission Guidelines", details: "Please submit a 1 page summary using the IEEE conference template: https://www.ieee.org/conferences/publishing/templates"}
- - {title: "Evaluation", details: "Submissions will be evaluated based on scholarly merit, clarity, innovation, methodological rigor, and potential impact in healthcare applications. Accepted posters will be presented during the dedicated poster session."}
- - {title: "Important Dates", details: "Abstract submission deadline: <s>31 March 2026</s> 29 May 2026<br>Notification of acceptance: 1 June 2026<br>Registration deadline: 15 June 2026<br>Poster session: 8-9 July 2026"}
-
-
-# Pitch Challenge
-pitchTitle: "<b>Healthcare Innovation Pitch Challenge</b> 2026"
-pitchTheme: "Care Deliveries Transformation - How Technology is Redefining Healthcare"
-pitchDescription: "<br>Following a successful inaugural edition showcasing eight promising startups, the Healthcare Innovation Pitch Challenge returns to fuel another year of innovation and collaboration.<br><br>Calling <b>global healthcare companies and startups</b>—this is your opportunity to shine.<br><br>"
-pitchUrl: "https://forms.cloud.microsoft/r/YHbPGCB49U"
-pitchButtonText: "Apply to pitch"
-pitchHeroImage: "HAI25 background.jpg"
-
-# Pitch About Block
-pitchBenefitCards:
- - {title: "Connect", image: "connect.png", information: 'with leading investors and industry experts'}
- - {title: "Network", image: "network.png", information: 'with potential partners and mentors'}
- - {title: "Elevate", image: "elevate.png", information: 'your visibility within the healthcare AI community'}
-
-# Pitch Challenge Important Dates
-pitchDatesTitle: "Important Dates"
-pitchDatesBlockImage: "important-dates.jpg"
-pitchDatesRows:
- - {title: "Application Deadline", date: "<s>Tuesday, 31 March 2026</s><br>Friday, 29 May 2026"}
- - {title: "Notification of Acceptance", date: "Sunday, 31 May 2026"}
- - {title: "Pitch Date", date: "Thursday, 9 July 2026"}
-
-# Pitch Challenge Why Apply Block
-whyApplyTitle: "Why Apply"
-whyApplyDescription: "Participants will have the opportunity to pitch their ideas and receive expert feedback from a panel of judges and industry leaders.<br><br>The top three teams will gain access to:<br>- Recognition during the symposium<br>- Exclusive networking opportunities with investors and strategic partners<br>- Potential follow-up discussions or funding introductions"
-
-# Pitch Challenge Prizes
-pitchPrizesTitle: "Attractive Cash Prizes"
-pitchPrizesBlockImage: "prizes.jpg"
-pitchPrizesRows:
-- {title: "Grand Prize", prize: "$10,000 SGD"}
-- {title: "Second Place", prize: "$5,000 SGD"}
-- {title: "Third Place", prize: "$3,000 SGD"}
-
-# Pitch Important Notes
-pitchNotesTitle: "Important Notes"
-pitchNotesRows:
- - {title: "Attractive cash prizes for the top 3 teams", image: "cashprizes.png"}
- - {title: "Global healthcare companies and startups are welcome to apply", image: "companiesstartups.png"}
- - {title: "Shortlisted teams will present onsite at the symposium", image: "presentonsite.png"}
-
-# Pitch Challenge FAQ Block
-pitchFaqRows:
- - {title: "Who should apply?", details: "Startups or companies working on innovative healthcare or AI-driven solutions are welcome to apply. We accept early-stage, growth-stage, and research-based ventures."}
- - {title: "Is there a fee to participate?", details: "No, participation in the pitch challenge is free of charge. However, teams are responsible for their own travel and accommodation if attending the event."}
- - {title: "How do I register, and what is required in the application?", details: "All applicants must register by completing the online registration form and submit the following:<br>- A pitch deck (PDF or PowerPoint, max file size of 100Mb)<br>- A pitch video (Length: up to 3.5 minutes, format and size: .mp4, .avi, max file size of 1 GB)"}
- - {title: "How long is the pitch?", details: "Each team will have 4 minutes to pitch, followed by 2-3 minutes of Q&A with the judges."}
- - {title: "When is the application deadline?", details: "Application deadline: <s>31 March 2026</s> 29 May 2026<br>Notification of acceptance: 31 May 2026<br>Pitch: 9 July 2026"}
- - {title: "What is the judging criteria?", details: "Judges will evaluate the pitches based on <br>- Innovation and uniqueness<br>- Impact on healthcare<br>- Feasibility and scalability<br>- Team Capability<br>- Clarity of presentation"}
- - {title: "What are the benefits of participating in the Healthcare Innovation Pitch Challenge?", details: "Opportunity to pitch and receive professional feedback from the judging panel and industry experts. Top 3 teams will receive:<br>- Recognition at the symposium<br>- Networking opportunities with investors and partners<br>- Potential follow-up meetings or funding introductions</li></ul>"}
- - {title: "How many members can attend the symposium?", details: "Up to two members from the same company will receive complimentary access to HAI 2026. Additional members may register to attend the event."}
- - {title: "Can I submit more than one application?", details: "Founders should only submit one application per company."}
- - {title: "Is may application confidential?", details: "Yes, all applications are kept confidential within the organising team and shared only with the judging panel as required for their evaluation."}
-
-
 # Sponsorship
-sponsorDescription: "Be part of shaping the future of healthcare innovation at HAI 2026 - where breakthrough ideas and emerging technologies come together to accelerate real-world healthcare impact."
+sponsorDescription: "Be part of shaping the future of healthcare innovation at HAI 2027 - where breakthrough ideas and emerging technologies come together to accelerate real-world healthcare impact."
 sponsorRowsTitle: "Why sponsor?"
 sponsorRows:
  - {title: "Brand Visibility", image: "brand.png", details: "Amplify your brand with prominent logo placement across event collateral, digital platforms, and on-site signage, reaching industry leaders and decision-makers throughout the event."}
@@ -231,29 +99,3 @@ sponsorEnquirySubtitle: "Shape the Future of Healthcare AI"
 sponsorEnquiryDescription: "Connect with innovators driving healthcare transformation"
 sponsorEnquiryButton: "Request sponsorship details"
 sponsorEnquiryImage: "highlights.png"
-
-# Our Sponsors
-ourSponsorsTitle: "HAI 2026 Sponsors"
-ourSponsorsDescription: 
-
-diamondSponsorsTitle: "Diamond Sponsors"
-diamondSponsorsRows:
- - {title: "Amazon Web Services", image: "aws.png", details: "Amazon Web Services (AWS) is guided by customer obsession, pace of innovation, commitment to operational excellence, and long-term thinking. By democratizing technology for nearly two decades and making cloud computing and generative AI accessible to organizations of every size and industry, AWS has built one of the fastest-growing enterprise technology businesses in history. Millions of customers trust AWS to accelerate innovation, transform their businesses, and shape the future. With the most comprehensive AI capabilities and global infrastructure footprint, AWS empowers builders to turn big ideas into reality. Learn more at aws.amazon.com and follow @AWSNewsroom."}
- - {title: "Moonplay", image: "moonplay.png", details: "<p>Established in July 2023 and headquartered in Singapore, MOONPLAY is a core infrastructure provider for the AI era, dedicated to making computing power and intelligent services as accessible as water and electricity. As a pioneering force in Web3 and digital infrastructure, MOONPLAY specializes in building <b>DPIN ecosystem</b>, developing <b>Compute Power</b> and <b>Real Data Assets (RDA)</b> import & export, empowering organizations to leverage high-fidelity data for transformative impact.</p><p>MOONPLAY integrates advanced AI infrastructure and decentralized systems to tackle specific challenges within major industry verticals, including <b>RegTech</b>, <b>LegalTech</b>, <b>HealthTech</b>, <b>HospitalityTech</b>, and <b>Ecological & ESG dMRV</b>. By partnering with established leaders, the company develops practical solutions that drive efficiency, transparency, and innovation across these sectors.</p><p>Currently, MOONPLAY has built a comprehensive product ecosystem covering computing infrastructure, AI Agent networks, enterprise intelligence upgrades, and embodied AI applications. This framework supports diverse AI workloads—including large-scale model training, inference, and multi-modal processing—while advancing cutting-edge scenarios like digital-physical fusion and autonomous systems. With a growing global distributed intelligent network, MOONPLAY has already deployed core nodes across the Asia-Pacific region, including <b>Singapore</b>, <b>Malaysia</b>, and <b>Hong Kong</b>.</p>"}
- - {title: "NTT DATA", image: "ntt.png", details: "NTT DATA is a global leader in digital business and technology services, helping organisations innovate, transform and thrive in an increasingly connected world. Operating in over 70 countries and regions, NTT DATA combines deep industry expertise with advanced capabilities in cloud, data, AI, cybersecurity and managed services to deliver transformative outcomes at scale. In healthcare, NTT DATA partners with providers and public sector institutions to reimagine care delivery, improve patient experiences, optimise operations, and enable data driven innovation. Through secure and intelligent technology solutions, NTT DATA is committed to shaping a more resilient, efficient, and patient centric healthcare ecosystem."}
-
-platinumSponsorsTitle: "Platinum Sponsors"
-platinumSponsorsRows: 
- - {title: "EVYD Technology", image: "evyd.png", details: "EVYD is a Southeast Asia-based healthcare technology company with a vision to build a future where everyone can access better health. We leverage our deep expertise in healthcare data processing and AI to enable our partners to gain insights for informed decision making in healthcare and implement personalized health promotion, risk assessment and chronic disease management programmes at scale to improve population health outcomes. "}
- - {title: "Sin-Iron Innovation Technology", image: "siniron.png", details: "<p>Sin-Iron is a Singapore-based healthcare technology innovator. The company collaborates with A*STAR on AI-driven healthcare research and aligns with Singapore’s national healthcare transformation agenda and the EDB’s Singapore+ innovation strategy.</p><p>Rooted in Singapore’s innovation ecosystem, Sin-Iron brings together cross-border technological strengths to address long-term healthcare development needs. The company is focused on building scalable, intelligent healthcare infrastructure and advancing sustainable digital healthcare innovation, with strong emphasis on real-world clinical application and ecosystem collaboration across both public and private healthcare sectors.</p><p>By enabling more efficient and connected healthcare operations, Sin-Iron supports institutions in easing workforce pressure, improving operational efficiency, enhancing medication safety, and ultimately delivering better patient care experiences.</p>"}
- - {title: "Workato", image: "workato.png", details: "Workato is the leading Enterprise Control and Execution Platform for AI — the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade of running mission-critical processes for over half the Fortune 500 — including Nasdaq, Amazon, Cisco, Vodafone, Atlassian, and Lucid Motors — Workato turns over 14,000 enterprise systems AI needs to act on into one governed execution layer. Recognized as a Leader in the Gartner® Magic Quadrant™ for Integration Platform as a Service for eight consecutive years, Workato is the strategic layer enterprises need for their transformative AI initiatives. For more information, visit workato.com."}
- # - {title: "SIP Science & Tech", image: "", details: ""}
-
-########## >>>>>>>>>>>>>>>>  GOLD SPONSORS DO NOT GET DETAILED PROFILE IN WEBPAGE!!!!!!!!!!!
-### goldSponsorsTitle:
-### goldSponsorsRows:
-###  - {title: "BDH", image: "bdh.png", details: "<p>The Biomedical Data Hub (BDH) is a national platform funded by Singapore’s National Research Foundation and hosted at A*STAR (the Agency for Science, Technology and Research).</p><p>BDH unlocks the value of biomedical data through trusted curation, data discovery, secure access, and responsible analytics infrastructure, enabling cutting-edge research, AI development, and digital health innovation in Singapore and beyond.</p>"}
-###  - {title: "Danone", image: "danone.png", details: "<p>Danone is a leading global food and beverage company with three main fast-growing categories: Essential Dairy and Plant-based products, Waters, and Specialized Nutrition. We’re driven by our mission to bring health through food to as many people as possible by creating nutritious products, raising awareness about healthy eating and drinking habits, and conducting our business sustainably.</p><p>The Renew Danone strategy is our plan to create long-term value for our business by innovating with our partners, while supporting vulnerable communities. Today, Danone is included in leading sustainability indexes and has been globally B Corp certified since 2025.</p>"}
-###  - {title: "NVIDIA | PTC", image: "", details: "" }
-
-###  - {title: "Lorong AI", image: "", details: "<p>Lorong AI is Singapore's hub for the AI community, bringing together practitioners and creators to connect and grow through a collaborative environment and curated programming. Since launching in January 2025, it has fostered a vibrant community with members across government, industry and research sectors.</p><p>For more information, visit https://lorong.ai</p>"}

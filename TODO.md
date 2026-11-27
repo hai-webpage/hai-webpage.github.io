@@ -1,0 +1,60 @@
+# HAI 2027 website: to-do
+
+## Make the site work from mainland China (decision needed)
+
+Goal: the site must be reachable and fast from mainland China, and visible to
+Chinese search engines.
+
+**Where it stands**
+- The pages themselves are already fine: all fonts, CSS, JS and images are
+  self-hosted. Nothing loads from Google, YouTube or other blocked CDNs.
+- The risk is the hosting. GitHub Pages (`*.github.io`, IPs `185.199.108-111.153`)
+  is often slow or intermittently unreachable from mainland China.
+- Google Search Console does not affect who can open the site. It only reports on
+  Google search. For China the equivalents are below.
+
+**Tasks**
+- [ ] **Measure first.** Test `healthsymposium.ai` from mainland vantage points
+      (e.g. itdog.cn, boce.aliyun.com, 17ce.com) and note load time and failures.
+      Do this before spending effort on a migration.
+- [ ] **Search visibility.** Replace Google Search Console with:
+      - Baidu Search Resource Platform (ziyuan.baidu.com) for Baidu. Registration
+        and site verification may need a Chinese phone number; check requirements.
+      - Bing Webmaster Tools (reachable from China; also feeds some other engines).
+- [ ] **Analytics.** Do not use Google Analytics (blocked). Options: Baidu Tongji,
+      or a self-hosted privacy-friendly tool (Umami or Plausible). Analytics is
+      currently disabled in `_config.yml`.
+- [ ] **Hosting option, pick one:**
+      1. *Keep GitHub Pages* if the measurement shows acceptable speed.
+      2. *Mirror in a Hong Kong region* (Alibaba Cloud OSS+CDN or Tencent Cloud
+         COS+CDN). No ICP filing required, usually reachable and faster than
+         GitHub. Deploy the built `_site/` with a GitHub Action.
+      3. *Hosting inside mainland China* needs an ICP filing, which requires a
+         Chinese entity or partner. Likely too heavy unless a local partner exists.
+- [ ] **DNS.** The domain's DNS is at name.com, which cannot answer differently
+      by region. To send China visitors to a mirror, move DNS to a provider with
+      geo-routing (Cloudflare, Route 53, DNSPod, Alibaba DNS), or use a separate
+      hostname such as `cn.healthsymposium.ai`.
+- [ ] **Keep it China-friendly when adding content.** Do not add Google Fonts,
+      Google Maps, reCAPTCHA, Google Analytics, or embedded YouTube, Twitter/X or
+      Facebook widgets. Host videos on a platform reachable from China (Bilibili,
+      Tencent Video, Youku) or self-host short clips.
+- [ ] **Check third-party links** reachable from China (registration platform,
+      Luma, Glue Up) and consider a WeChat QR code or contact for Chinese attendees.
+
+## Site content for 2027
+- [ ] Confirm organisers, co-organisers and supporters (`_data/organizers.yml` only
+      lists A*STAR IAIC for now).
+- [ ] Sponsor page: review wording, add 2027 sponsors to `_data/partners.yml` when confirmed.
+- [ ] Programme, speakers, registration: restore from the 2026 repo or the
+      `v2026-final` tag as needed (e.g. `git checkout v2026-final -- programme.html`),
+      then replace the data.
+- [ ] Replace the hero and share images if new artwork is made.
+
+## Housekeeping
+- [ ] Add redirect pages for the old 2026 paths (`/programme/`, `/speakers/`,
+      `/pitch/`, `/poster/`) to `https://2026.healthsymposium.ai`, and a 404 page.
+- [ ] Refresh link previews (LinkedIn Post Inspector, Facebook Sharing Debugger).
+- [ ] Verify `healthsymposium.ai` at the GitHub organisation level (Pages domain
+      verification, TXT record) to prevent subdomain takeover.
+- [ ] Add valid Event structured data (JSON-LD) for 2027.

@@ -11,7 +11,7 @@ exclude: ['/automation/', 'README.md', 'LICENSE.txt', 'CNAME']
 # Site Settings
 title: "Healthcare AI Symposium 2027"
 email: "Health_AI@a-star.edu.sg"
-description: "Healthcare AI Symposium 2027, Singapore. Dates and programme to be announced."
+description: "Healthcare AI Symposium 2027, 15-17 July 2027, Singapore"
 baseurl: ""
 url: "https://healthsymposium.ai"
 #googleAnalyticsTrackingId: "G-01Y9DZ782N"
@@ -52,14 +52,14 @@ rightNavigationButtons: []
 # Hero Block
 heroImage: "HAI26 Website Masthead.png"
 heroTitle: "4th Annual<br>Healthcare AI Symposium<br>2027"
-eventVenue: "Singapore"
-eventDate: "Dates to be announced"
+eventVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
+eventDate: "Singapore, 15-17 July 2027"
 #heroButtons:
 # - {link: "https://a-star-engagementportal.glueup.com/event/162425/register/", text: "Register Now"}
 
 # About Block
 aboutTitle: "About HAI 2027"
-aboutDescription: "The 4th edition of the Healthcare AI (HAI) Symposium will return to Singapore in 2027, bringing together the healthcare innovation ecosystem. Details on dates, venue, programme and speakers will be announced soon."
+aboutDescription: "The 4th edition of the Healthcare AI (HAI) Symposium returns to Singapore from 15–17 July 2027 at the Grand Ballroom, Grand Copthorne Waterfront Hotel, convening the healthcare innovation ecosystem. Details on the programme, speakers and registration will be announced soon."
 aboutBlock: []
 
 # GOH Block

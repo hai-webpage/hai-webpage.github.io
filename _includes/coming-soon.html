@@ -1,0 +1,15 @@
+<!-- Begin Coming Soon Section -->
+<section id="coming-soon" class="about">
+    <div class="content-wrapper">
+        <div class="col-lg-8 col-lg-offset-2">
+            <h3>{{ include.title }}</h3>
+            <p class="text-left">{{ include.text }}</p>
+            <br>
+            {% if include.archive_path %}
+            <a href="{{ site.archiveSiteUrl }}{{ include.archive_path }}" class="btn btn-primary waves-effect waves-button waves-light waves-float">{{ include.button }}</a>
+            {% endif %}
+            <a href="{{ '/' | relative_url }}" class="btn btn-default waves-effect waves-button waves-light waves-float">Back to home</a>
+        </div>
+    </div>
+</section>
+<!-- End Coming Soon Section -->

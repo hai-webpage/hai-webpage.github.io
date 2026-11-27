@@ -52,8 +52,11 @@ Chinese search engines.
 - [ ] Replace the hero and share images if new artwork is made.
 
 ## Housekeeping
-- [ ] Add redirect pages for the old 2026 paths (`/programme/`, `/speakers/`,
-      `/pitch/`, `/poster/`) to `https://2026.healthsymposium.ai`, and a 404 page.
+- [x] Old 2026 paths: `/programme/`, `/speakers/`, `/pitch/`, `/poster/` show "coming soon"
+      pages that link to the 2026 archive, and `404.html` is custom. When real 2027
+      content is ready, replace the stub page at the same path (do not add redirects:
+      these paths are reused each year). Remove `sitemap: false` from a page when
+      it gets real content.
 - [ ] Refresh link previews (LinkedIn Post Inspector, Facebook Sharing Debugger).
 - [ ] Verify `healthsymposium.ai` at the GitHub organisation level (Pages domain
       verification, TXT record) to prevent subdomain takeover.

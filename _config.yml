@@ -24,6 +24,9 @@ archiveNoticeText: "This is the archive of the Healthcare AI Symposium 2026."
 archiveUrl: ""
 archiveLinkText: "Visit the current edition"
 
+# Previous edition (linked from placeholder and 404 pages)
+archiveSiteUrl: "https://2026.healthsymposium.ai"
+
 # Organizer Info
 organizerName: "A*STAR IAIC"
 organizerAlternateName: "Institute of Advanced Intelligence and Computing"

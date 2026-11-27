@@ -5,7 +5,7 @@ plugins:
 # Build Settings
 markdown: kramdown
 permalink: pretty
-exclude: ['/automation/', '/scripts/', 'README.md', 'TODO.md', 'LICENSE.txt', 'CNAME', 'Gemfile', 'Gemfile.lock']
+exclude: ['/automation/', '/scripts/', 'vendor/', 'node_modules/', 'README.md', 'TODO.md', 'LICENSE.txt', 'CNAME', 'Gemfile', 'Gemfile.lock']
 
 
 # Site Settings

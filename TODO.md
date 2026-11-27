@@ -48,7 +48,9 @@ Chinese search engines.
 - [ ] Sponsor page: review wording, add 2027 sponsors to `_data/partners.yml` when confirmed.
 - [ ] Programme, speakers, registration: restore from the 2026 repo or the
       `v2026-final` tag as needed (e.g. `git checkout v2026-final -- programme.html`),
-      then replace the data.
+      then replace the data. **Remove `noindex: true` from the page front matter** when
+      you restore real content, or the page stays hidden from search engines (and
+      remove `sitemap: false` so it is listed in the sitemap).
 - [ ] Replace the hero and share images if new artwork is made.
 - [ ] **Waiting on the 2027 masthead** (REMIND RICARDO). Once available, replace
       `HAI26 Website Masthead.png` in `img/sections-background/`, and update the

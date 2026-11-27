@@ -50,6 +50,11 @@ Chinese search engines.
       `v2026-final` tag as needed (e.g. `git checkout v2026-final -- programme.html`),
       then replace the data.
 - [ ] Replace the hero and share images if new artwork is made.
+- [ ] **Waiting on the 2027 masthead** (REMIND RICARDO). Once available, replace
+      `HAI26 Website Masthead.png` in `img/sections-background/`, and update the
+      references: `socialImage` (og:image / twitter:card, `_config.yml`) and the
+      `image:` front matter in `404.html` and the coming-soon pages. Then refresh
+      link previews.
 
 ## Housekeeping
 - [x] Old 2026 paths: `/programme/`, `/speakers/`, `/pitch/`, `/poster/` show "coming soon"

@@ -1,0 +1,36 @@
+name: Site checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: .ruby-version
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      # Internal links, images and scripts must resolve. External links are not
+      # checked here: they are flaky and would fail builds for unrelated reasons.
+      - name: Check internal links, images and scripts
+        run: |
+          gem install html-proofer --no-document
+          htmlproofer _site --disable-external --no-enforce-https
+
+      # The site must stay self-hosted so it works from mainland China (TODO.md).
+      - name: Check no external scripts, styles, images or fonts
+        run: scripts/check-external-resources.sh _site

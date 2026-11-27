@@ -9,9 +9,9 @@ exclude: ['/automation/', 'README.md', 'LICENSE.txt', 'CNAME']
 
 
 # Site Settings
-title: "Healthcare AI Symposium 2026"
+title: "Healthcare AI Symposium 2027"
 email: "Health_AI@a-star.edu.sg"
-description: "Healthcare AI Symposium 2026, 8-10 July 2026, Singapore"
+description: "Healthcare AI Symposium 2027, Singapore. Dates and programme to be announced."
 baseurl: ""
 url: "https://healthsymposium.ai"
 #googleAnalyticsTrackingId: "G-01Y9DZ782N"
@@ -44,34 +44,23 @@ c4sponsorsUrl: "/sponsor/"
 # Navigation
 navigationLinks:
  - {permalink: "/", text: "Home"}
- - {permalink: "/programme/", text: "Programme"}
- - {permalink: "/speakers/", text: "Speakers"}
- - {permalink: "/poster/", text: "Posters"}
- - {permalink: "/pitch/", text: "Pitch"}
- - {link: "https://luma.com/6s8sbqep", text: "Codex Hackathon"}
- - {permalink: "/sponsor/", text: "Sponsor"}
- #- {permalink: "/codexhackathon/", text: "Hackathon"}
+ - {link: "https://2026.healthsymposium.ai", text: "HAI 2026"}
  - {link: "https://yimingqian889.wixsite.com/ai-health-innovation", text: "HAI 2025"}
-bottomNavigationLinks:
- - {permalink: "/sponsor/", text: "Become a sponsor"}
-rightNavigationButtons:
- - {permalink: "/sponsor/", text: "Become a sponsor"}
+bottomNavigationLinks: []
+rightNavigationButtons: []
 
 # Hero Block
 heroImage: "HAI26 Website Masthead.png"
-heroTitle: "3rd Annual<br>Healthcare AI Symposium<br>2026"
-eventVenue: "Grand Ballroom, One Farrer Hotel"
-eventDate: "Singapore, 8-10 July 2026"
+heroTitle: "4th Annual<br>Healthcare AI Symposium<br>2027"
+eventVenue: "Singapore"
+eventDate: "Dates to be announced"
 #heroButtons:
 # - {link: "https://a-star-engagementportal.glueup.com/event/162425/register/", text: "Register Now"}
 
 # About Block
-aboutTitle: "About HAI 2026"
-aboutDescription: "The 3rd edition of the Healthcare AI (HAI) Symposium returns to Singapore from 8–10 July 2026, convening the healthcare innovation ecosystem to exchange ideas, forge collaborations, and connect across disciplines. <br><br>This year’s symposium is dedicated to “<b>Designing the Future of Intelligent Health: Advancing Healthcare Through AI, MedTech and Digital Systems</b>.” <br><br>Join us to explore the latest developments in AI, MedTech, and digital healthcare, alongside policymakers, healthcare professionals, academics, investors, and industry leaders, as we shape the future of intelligent health together."
-aboutBlock:
- - {title: "Experience", image: "experience.png", text: "two-days of cutting-edge insights in healthcare AI and digital innovations." }
- - {title: "Gain", image: "gain.png", text: "practical skills in our full-day hands-on workshop." }
- - {title: "Showcase", image: "showcase.png", text: "your startup at the Healthcare Innovation Pitch Challenge!" }
+aboutTitle: "About HAI 2027"
+aboutDescription: "The 4th edition of the Healthcare AI (HAI) Symposium will return to Singapore in 2027, bringing together the healthcare innovation ecosystem. Details on dates, venue, programme and speakers will be announced soon."
+aboutBlock: []
 
 # GOH Block
 gohImage: "goh.jpg"

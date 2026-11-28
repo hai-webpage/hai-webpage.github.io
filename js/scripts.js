@@ -291,13 +291,34 @@
 
         //Side menu
         var container = $('.st-container');
-        $('#menu-trigger').click(function(event) {
+        var menuTrigger = $('#menu-trigger');
+        function setMenuOpen(open) {
+            container.toggleClass('st-menu-open', open);
+            menuTrigger.attr({
+                'aria-expanded': open ? 'true' : 'false',
+                'aria-label': open ? 'Close menu' : 'Open menu'
+            });
+        }
+        menuTrigger.click(function(event) {
             event.stopPropagation();
-            container.toggleClass('st-menu-open');
+            setMenuOpen(!container.hasClass('st-menu-open'));
+        });
+        menuTrigger.keydown(function(event) {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                event.stopPropagation();
+                setMenuOpen(!container.hasClass('st-menu-open'));
+            }
+        });
+        $(document).keydown(function(event) {
+            if (event.key === 'Escape' && container.hasClass('st-menu-open')) {
+                setMenuOpen(false);
+                menuTrigger.focus();
+            }
         });
         $('.st-pusher').click(function() {
             if (container.hasClass('st-menu-open')) {
-                container.removeClass('st-menu-open');
+                setMenuOpen(false);
             }
         });
 

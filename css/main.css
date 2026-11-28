@@ -3129,7 +3129,7 @@ nav li a.current,nav li a:hover {
 
 .top-section-hero {
   width: 100%;
-  height: 100%;
+  height: 100vh;
   padding-top: 0
 }
 
@@ -6857,4 +6857,48 @@ nav li a.current,nav li a:hover {
 
 .notice-banner-archive a {
   color: #fff
+}
+
+/* Accessibility */
+.skip-link:focus {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 10000;
+  padding: 10px 16px;
+  background: #fff;
+  color: #000;
+  font-weight: 500;
+  box-shadow: 0 0 0 3px #0b57d0
+}
+
+#main-content:focus {
+  outline: 0;
+  box-shadow: none
+}
+
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+[role="button"]:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 3px solid #0b57d0;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #fff
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    -webkit-animation: none !important;
+    animation: none !important
+  }
+
+  .hiding {
+    opacity: 1 !important
+  }
+
+  * {
+    -webkit-transition-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important
+  }
 }

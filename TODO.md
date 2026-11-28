@@ -67,6 +67,16 @@ Chinese search engines.
 - [ ] Refresh link previews (LinkedIn Post Inspector, Facebook Sharing Debugger).
 - [ ] Verify `healthsymposium.ai` at the GitHub organisation level (Pages domain
       verification, TXT record) to prevent subdomain takeover.
+- [ ] Accessibility, still open (basic pass done: skip link, landmarks, labelled icon links,
+      keyboard menu button, focus ring, reduced motion):
+      - Contrast: white text on the orange primary button (`#ff5800`) is about 3.2:1,
+        below the 4.5:1 AA minimum for normal text. A darker orange (around `#c94400`)
+        would pass; this is a brand decision. Also check hero text over photos.
+      - Headings jump from `h1` straight to `h3` (and use `h5` for sub-headings).
+        Fixing needs CSS changes because styles are tied to the tag.
+      - On mobile, the slide-out menu links stay in the tab order while off-screen.
+      - Links with `target="_blank"` do not warn that they open a new tab.
+      - Test with a screen reader (VoiceOver) and keyboard only before the site goes live.
 - [x] Add valid Event structured data (JSON-LD) for 2027 (`_includes/event-jsonld.html`,
       driven by `eventStartDate`, `eventEndDate`, `eventVenueAddress` in `_config.yml`).
 - [x] Venue street address and postal code in `_config.yml` confirmed correct.

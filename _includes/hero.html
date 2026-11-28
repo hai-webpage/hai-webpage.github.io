@@ -1,7 +1,7 @@
 <!-- Begin Hero Section -->
 <section id="top-section-hero" class="top-section-hero top-section image-section" style="background-image: url('{{ site.baseurl }}/img/sections-background/{{ site.heroImage }}');">
     {% include navigation.html %}
-    <div class="content-wrapper">
+    <div class="content-wrapper" id="main-content" tabindex="-1">
     <div class="jumbotron">
             <h1>{{ site.heroTitle }}</h1>
             <br><br>
@@ -12,8 +12,8 @@
             <a href="{% if button.permalink != null %} {{ button.permalink | prepend: site.baseurl }} {% else %} {{ button.link }} {% endif %}" class="btn btn-primary waves-effect waves-button waves-light waves-float" {% if button.link != null %}target="_blank"{% endif %}>{{ button.text }}</a>
             {% endfor %}
     </div>
-    <a href="#about" class="explore">
-        <svg class="icon icon-arrow-down" viewBox="0 0 32 32">
+    <a href="#about" class="explore" aria-label="Scroll to About section">
+        <svg class="icon icon-arrow-down" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
             <use xlink:href="{{ site.baseurl }}/img/sprites/sprites.svg#icon-arrow-down"></use>
         </svg>
     </a>

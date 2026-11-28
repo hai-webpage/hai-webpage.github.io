@@ -83,7 +83,7 @@ partnersC4sponsorsButton: "Become a sponsor"
 
 # Footer
 socialLinks:
- - {link: "https://www.linkedin.com/company/healthcare-ai-symposium/", icon: "linkedin"}
+ - {link: "https://www.linkedin.com/company/healthcare-ai-symposium/", icon: "linkedin", label: "LinkedIn"}
  #- {permalink: "/feed.xml", icon: "rss"}
 footerBlocks:
  -

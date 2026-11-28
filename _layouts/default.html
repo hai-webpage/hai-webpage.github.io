@@ -8,13 +8,16 @@ layout: compress
 {% include head.html %}
 
 <body>
+    <a class="skip-link sr-only sr-only-focusable" href="#main-content">Skip to main content</a>
     <div id="st-container" class="st-container disable-scrolling">
         <div class="st-pusher">
             <div class="st-content">
 
                 {% include archive-banner.html %}
 
-                {{ content }} 
+                <main>
+                {{ content }}
+                </main>
 
                 {% include footer.html %}
 

@@ -1,9 +1,6 @@
 <!-- Begin Footer -->
 <footer id="footer" class="footer">
 	<div class="row">
-		<div class="pull-left col-md-6 col-xs-6">
-			<div class="g-plusone" data-size="medium" data-annotation="inline" data-width="300" data-href="{{ site.url }}"></div>
-		</div>
 		<div class="logo logo-footer logo-white pull-right"></div>
 	</div>
 	<div class="row">
@@ -24,8 +21,8 @@
 			<ul class="social-links">
 				{% for social in site.socialLinks %}
 				<li>
-					<a href="{% if social.permalink != null %} {{ social.permalink | prepend: site.baseurl }} {% else %} {{ social.link }} {% endif %}" target="_blank">
-						<svg class="icon icon-{{ social.icon }}" viewBox="0 0 30 32">
+					<a href="{% if social.permalink != null %} {{ social.permalink | prepend: site.baseurl }} {% else %} {{ social.link }} {% endif %}" target="_blank" aria-label="{{ social.label | default: social.icon | capitalize }}">
+						<svg class="icon icon-{{ social.icon }}" viewBox="0 0 30 32" aria-hidden="true" focusable="false">
 							<use xlink:href="{{ site.baseurl }}/img/sprites/sprites.svg#icon-{{ social.icon }}"></use>
 						</svg>
 					</a>

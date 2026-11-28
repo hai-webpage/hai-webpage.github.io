@@ -1,1 +1,50 @@
-[]
+# Programme timings. Times are 24-hour (HH:MM). Each timeslot lists session ids
+# from _data/sessions.yml. endTime is optional.
+-
+  date: "2027-07-15"
+  dateTitle: "Day 1"
+  dateReadable: "Thu, July 15"
+  dateVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
+  tracks:
+    - {title: "Programme", color: "#206a87"}
+  timeslots:
+    - {startTime: "8:30", sessionIds: [001]}
+    - {startTime: "9:00", sessionIds: [010]}
+    - {startTime: "9:10", sessionIds: [011]}
+    - {startTime: "9:20", sessionIds: [012]}
+    - {startTime: "9:50", sessionIds: [013]}
+    - {startTime: "10:10", sessionIds: [014]}
+    - {startTime: "10:20", sessionIds: [002]}
+    - {startTime: "10:50", sessionIds: [020]}
+    - {startTime: "12:20", sessionIds: [003]}
+    - {startTime: "13:30", sessionIds: [021]}
+    - {startTime: "15:00", sessionIds: [002]}
+    - {startTime: "15:30", sessionIds: [022]}
+    - {startTime: "17:00", sessionIds: [029]}
+-
+  date: "2027-07-16"
+  dateTitle: "Day 2"
+  dateReadable: "Fri, July 16"
+  dateVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
+  tracks:
+    - {title: "Programme", color: "#206a87"}
+  timeslots:
+    - {startTime: "8:30", sessionIds: [030]}
+    - {startTime: "8:35", sessionIds: [031]}
+    - {startTime: "10:05", sessionIds: [002]}
+    - {startTime: "10:20", sessionIds: [032]}
+    - {startTime: "12:00", sessionIds: [003]}
+    - {startTime: "13:30", endTime: "15:00", sessionIds: [033]}
+    - {startTime: "15:00", sessionIds: [002]}
+    - {startTime: "15:30", sessionIds: [034]}
+    - {startTime: "17:00", sessionIds: [035]}
+    - {startTime: "17:20", sessionIds: [039]}
+-
+  date: "2027-07-17"
+  dateTitle: "Masterclass Day 3"
+  dateReadable: "Sat, July 17"
+  dateVenue: "Venue to be announced"
+  tracks:
+    - {title: "Programme", color: "#206a87"}
+  timeslots:
+    - {startTime: "8:30", endTime: "17:00", sessionIds: [040]}

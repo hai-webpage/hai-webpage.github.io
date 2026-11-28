@@ -46,11 +46,22 @@ Chinese search engines.
 - [ ] Confirm organisers, co-organisers and supporters (`_data/organizers.yml` only
       lists A*STAR IAIC for now).
 - [ ] Sponsor page: review wording, add 2027 sponsors to `_data/partners.yml` when confirmed.
-- [ ] Programme, speakers, registration: restore from the 2026 repo or the
-      `v2026-final` tag as needed (e.g. `git checkout v2026-final -- programme.html`),
-      then replace the data. **Remove `noindex: true` from the page front matter** when
-      you restore real content, or the page stays hidden from search engines (and
-      remove `sitemap: false` so it is listed in the sitemap).
+- [x] Programme: draft 2027 programme published from `HAI2027 Program_Update.pdf`
+      (`_data/schedule.yml` timings, `_data/sessions.yml` titles and descriptions;
+      no speakers yet). Still to do:
+      - Day 3 (Masterclass) is a single 8:30-17:00 placeholder; replace when confirmed.
+        Its venue is "Venue to be announced" until confirmed (update `dateVenue` in
+        `_data/schedule.yml`).
+      - Theme 7 is "jointly organised with SIMFONI" in the draft. Not published; add it
+        once the partnership is confirmed.
+      - Add speakers when confirmed (restore the speaker and modal templates from the
+        `v2026-final` tag if wanted).
+      - Remove the "draft programme and may change" notice when the programme is final.
+- [ ] Speakers, pitch, poster and registration pages: restore from the `v2026-final` tag
+      as needed (e.g. `git checkout v2026-final -- speakers.html`), then replace the data.
+      **Remove `noindex: true` from the page front matter** when you restore real content,
+      or the page stays hidden from search engines (and remove `sitemap: false` so it is
+      listed in the sitemap).
 - [ ] Replace the hero and share images if new artwork is made.
 - [ ] **Waiting on the 2027 masthead** (REMIND RICARDO). Once available, replace
       `HAI26 Website Masthead.png` in `img/sections-background/`, and update the

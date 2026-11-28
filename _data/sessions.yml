@@ -1,1 +1,90 @@
-[]
+# Sessions for the programme (see _data/schedule.yml for the timings).
+# Fields: id, title, label (optional, small text above the title),
+#         description (optional), service (true for registration, breaks, meals).
+# Draft programme: no speakers are confirmed yet, so none are listed.
+
+# Day 1 and Day 2: common
+-
+  id: 001
+  title: "Registration"
+  service: true
+-
+  id: 002
+  title: "Tea Break and Networking"
+  service: true
+-
+  id: 003
+  title: "Lunch, Networking and Exhibitions"
+  service: true
+
+# Day 1
+-
+  id: 010
+  title: "Opening Address and Welcome Remarks"
+-
+  id: 011
+  title: "Guest-of-Honour Address"
+-
+  id: 012
+  title: "Keynote Address"
+-
+  id: 013
+  title: "Plenary Talk"
+-
+  id: 014
+  title: "Key Announcements"
+-
+  id: 020
+  label: "Theme 1"
+  title: "Adding Healthy Years to Life"
+  description: "AI for Healthy Longevity"
+-
+  id: 021
+  label: "Theme 2"
+  title: "Investing in Healthy Longevity"
+  description: "Capital, Start-ups and Scaling AI Innovation"
+-
+  id: 022
+  label: "Theme 3"
+  title: "Intelligent MedTech"
+  description: "AI-Powered Imaging, Devices and Interventions"
+-
+  id: 029
+  title: "Day 1 Closing Remarks"
+
+# Day 2
+-
+  id: 030
+  title: "Opening Remarks"
+-
+  id: 031
+  label: "Theme 4"
+  title: "The Self-Improving Frontier"
+  description: "AI Agents, AI for Science and Autonomous Discovery"
+-
+  id: 032
+  label: "Theme 5"
+  title: "Safe by Design"
+  description: "Building Trustworthy AI Agents for Healthcare"
+-
+  id: 033
+  label: "Theme 6"
+  title: "Embodied AI for Care"
+  description: "Robotics and Physical AI for Ageing Well"
+-
+  id: 034
+  label: "Theme 7"
+  title: "Clinical AI in Practice"
+  description: "Local Relevance and Clinician Impact. Presentations and panel discussion."
+-
+  id: 035
+  title: "Awards Ceremony: Innovation Challenge / Hackathon"
+-
+  id: 039
+  title: "Closing Remarks"
+
+# Day 3 (placeholder until the masterclass programme is confirmed)
+-
+  id: 040
+  title: "Masterclass in Healthcare AI"
+  description: "Interactive sessions and hands-on workshops. Programme to be announced."

@@ -4949,6 +4949,18 @@ nav li a.current,nav li a:hover {
   margin-top: 12px
 }
 
+.programme-notice {
+  margin: 0;
+  padding: 40px 15px 0;
+  text-align: center;
+  color: #5d717a
+}
+
+.slot-description {
+  color: #5d717a;
+  margin: 8px 0 0
+}
+
 .modal-session-label {
   margin-bottom: 8px
 }

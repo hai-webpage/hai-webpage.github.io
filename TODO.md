@@ -46,14 +46,14 @@ Chinese search engines.
 - [ ] Confirm organisers, co-organisers and supporters (`_data/organizers.yml` only
       lists A*STAR IAIC for now).
 - [ ] Sponsor page: review wording, add 2027 sponsors to `_data/partners.yml` when confirmed.
-- [x] Programme: draft 2027 programme published from `HAI2027 Program_Update.pdf`
+- [x] Programme: draft 2027 programme published from `HAI2027 Program_Update-2.pdf; theme titles updated from it`
       (`_data/schedule.yml` timings, `_data/sessions.yml` titles and descriptions;
       no speakers yet). Still to do:
       - Day 3 (Masterclass) is a single 8:30-17:00 placeholder; replace when confirmed.
         Its venue is "Venue to be announced" until confirmed (update `dateVenue` in
         `_data/schedule.yml`).
-      - Theme 7 is "jointly organised with SIMFONI" in the draft. Not published; add it
-        once the partnership is confirmed.
+      - Theme 7 (SIMFONI) is published with SIMFONI in the title but no subtitle. The PDF
+        says "jointly organised with SIMFONI"; add that line once confirmed.
       - Add speakers when confirmed (restore the speaker and modal templates from the
         `v2026-final` tag if wanted).
       - Remove the "draft programme and may change" notice when the programme is final.

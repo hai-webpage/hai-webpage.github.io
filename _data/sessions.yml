@@ -41,13 +41,13 @@
 -
   id: 021
   label: "Theme 2"
-  title: "Investing in Healthy Longevity"
-  description: "Capital, Start-ups and Scaling AI Innovation"
+  title: "Backing the Breakthroughs"
+  description: "Capital, Ventures, and Scaling Healthcare AI"
 -
   id: 022
   label: "Theme 3"
-  title: "Intelligent MedTech"
-  description: "AI-Powered Imaging, Devices and Interventions"
+  title: "Seeing Deeper, Acting Faster"
+  description: "AI-Powered Diagnostics and Smart MedTech"
 -
   id: 029
   title: "Day 1 Closing Remarks"
@@ -59,23 +59,22 @@
 -
   id: 031
   label: "Theme 4"
-  title: "The Self-Improving Frontier"
-  description: "AI Agents, AI for Science and Autonomous Discovery"
+  title: "The Autonomous Frontier"
+  description: "Self-Improving AI, Scientific Agents, and Accelerated Discovery"
 -
   id: 032
   label: "Theme 5"
   title: "Safe by Design"
-  description: "Building Trustworthy AI Agents for Healthcare"
+  description: "Assurance, Guardrails, and Reliability for Healthcare AI"
 -
   id: 033
   label: "Theme 6"
-  title: "Embodied AI for Care"
+  title: "Caring Machines"
   description: "Robotics and Physical AI for Ageing Well"
 -
   id: 034
   label: "Theme 7"
-  title: "Clinical AI in Practice"
-  description: "Local Relevance and Clinician Impact. Presentations and panel discussion."
+  title: "SIMFONI: Clinically Grounded AI with Local Context for Real-World Impact"
 -
   id: 035
   title: "Awards Ceremony: Innovation Challenge / Hackathon"

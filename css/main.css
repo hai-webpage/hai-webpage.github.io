@@ -233,7 +233,7 @@ input,button,select,textarea {
 }
 
 a {
-  color: #03a9f4;
+  color: #00659d;
   text-decoration: none
 }
 
@@ -1547,7 +1547,7 @@ textarea.input-lg,select[multiple].input-lg {
 }
 
 .btn-link {
-  color: #03a9f4;
+  color: #00659d;
   font-weight: normal;
   border-radius: 0
 }
@@ -1702,7 +1702,7 @@ tbody.collapse.in {
 }
 
 a.thumbnail:hover,a.thumbnail:focus,a.thumbnail.active {
-  border-color: #03a9f4
+  border-color: #0083b4
 }
 
 .media {
@@ -2349,7 +2349,7 @@ b,strong {
 }
 
 a {
-  color: #03a9f4
+  color: #00659d
 }
 
 a:hover,a:active,a:focus {
@@ -3288,7 +3288,7 @@ nav li a.current,nav li a:hover {
   position: relative;
   min-height: 400px;
   padding-top: 0;
-  background: #03a9f4
+  background: #0083b4
 }
 
 .top-section .gradient-overlay {
@@ -3304,7 +3304,7 @@ nav li a.current,nav li a:hover {
   position: relative;
   min-height: 400px;
   padding-top: 0;
-  background: #03a9f4
+  background: #0083b4
 }
 
 .call-section .gradient-overlay {
@@ -3341,7 +3341,7 @@ nav li a.current,nav li a:hover {
 .statistic .stat {
   font-size: 100px;
   font-weight: 500;
-  color: #03a9f4
+  color: #00659d
 }
 
 .statistic .stat-info {
@@ -3350,7 +3350,7 @@ nav li a.current,nav li a:hover {
 
 .statistic hr {
   width: 20px;
-  border-top: 1px solid #03a9f4
+  border-top: 1px solid #0083b4
 }
 
 .statistic .small {
@@ -3371,7 +3371,7 @@ nav li a.current,nav li a:hover {
   font-size: 18.2px;
   font-weight: 300;
   margin: 0 0 15px;
-  color: #03a9f4
+  color: #00659d
 }
 
 .rockstar-speaker {
@@ -3650,7 +3650,7 @@ nav li a.current,nav li a:hover {
 .venue-text {
   padding: 30px 20px;
   color: #fff;
-  background: #03a9f4
+  background: #0083b4
 }
 
 .venue-text h5 {
@@ -4591,7 +4591,7 @@ nav li a.current,nav li a:hover {
 }
 
 .schedule .speaker-name {
-  color: #1a3440;
+  color: #00145c;
   font-size: 15px;
   line-height: 1.25;
   margin-left: 50px;
@@ -4599,7 +4599,7 @@ nav li a.current,nav li a:hover {
 }
 
 .schedule .speaker-position {
-  color: #6d7f87;
+  color: #586d8c;
   display: block;
   line-height: 1;
   font-size: 12px;
@@ -4630,7 +4630,7 @@ nav li a.current,nav li a:hover {
   padding: 12px;
   position: relative;
   z-index: 450;
-  border: 1px solid #e4ebef;
+  border: 1px solid #d6e4f1;
   border-radius: 8px;
   box-shadow: 0 14px 32px rgba(26,52,64,0.08)
 }
@@ -4671,7 +4671,7 @@ nav li a.current,nav li a:hover {
   background: transparent;
   border: 1px solid transparent;
   border-radius: 8px;
-  color: #1a3440;
+  color: #00145c;
   cursor: pointer;
   flex: 1 1 180px;
   margin: 0;
@@ -4683,15 +4683,15 @@ nav li a.current,nav li a:hover {
 }
 
 .schedule-tab:hover,.schedule-tab:focus {
-  background: #eef5f7;
-  border-color: #c9dbe2;
+  background: #eaf2fa;
+  border-color: #b9d1e6;
   box-shadow: none;
   outline: none
 }
 
 .schedule-tab.is-active {
-  background: #206a87;
-  border-color: #206a87;
+  background: #00659d;
+  border-color: #00659d;
   color: #fff;
   box-shadow: 0 10px 20px rgba(32,106,135,0.22)
 }
@@ -4727,7 +4727,7 @@ nav li a.current,nav li a:hover {
 }
 
 .schedule-table-heading {
-  color: #1a3440;
+  color: #00145c;
   font-weight: 300;
   margin: 6px 0 26px;
   text-align: left
@@ -4771,14 +4771,14 @@ nav li a.current,nav li a:hover {
   display: block;
   -webkit-transition: all 0.3s;
   transition: all 0.3s;
-  color: #1a3440;
+  color: #00145c;
   font-size: 30px;
   font-weight: 300
 }
 
 .timeslot-label:after {
-  background: #206a87;
-  border: 4px solid #f7fafb;
+  background: #00659d;
+  border: 4px solid #f5f9fd;
   border-radius: 50%;
   box-shadow: 0 0 0 1px rgba(32,106,135,0.18);
   content: "";
@@ -4791,7 +4791,7 @@ nav li a.current,nav li a:hover {
 }
 
 .timeslot:before {
-  background: #dfe9ed;
+  background: #d3e3f1;
   content: "";
   height: 100%;
   left: 117px;
@@ -4805,7 +4805,7 @@ nav li a.current,nav li a:hover {
 }
 
 .end-time {
-  color: #6d7f87;
+  color: #586d8c;
   display: block;
   font-size: 15px;
   font-weight: 400;
@@ -4833,7 +4833,7 @@ nav li a.current,nav li a:hover {
 }
 
 .slot-title,.track-header-title {
-  color: #1a3440;
+  color: #00145c;
   font-size: 22px;
   font-weight: 400;
   line-height: 1.28;
@@ -4842,7 +4842,7 @@ nav li a.current,nav li a:hover {
 }
 
 .slot-session-label,.slot-section-label,.modal-session-label {
-  color: #206a87;
+  color: #00659d;
   display: block;
   font-size: 12px;
   font-weight: 600;
@@ -4853,7 +4853,7 @@ nav li a.current,nav li a:hover {
 }
 
 .slot-section-label {
-  color: #5d717a;
+  color: #44597a;
   margin: 22px 0 12px
 }
 
@@ -4875,7 +4875,7 @@ nav li a.current,nav li a:hover {
 }
 
 .slot-presentation-speakers .speaker-position {
-  color: #1a3440;
+  color: #00145c;
   font-size: 17px;
   font-weight: 500;
   line-height: 1;
@@ -4914,9 +4914,9 @@ nav li a.current,nav li a:hover {
   padding: 24px 26px 26px;
   min-height: 112px;
   background: #fff;
-  border: 1px solid #e2ebef;
+  border: 1px solid #d6e4f1;
   border-radius: 8px;
-  border-top: 4px solid #206a87;
+  border-top: 4px solid #00659d;
   box-shadow: 0 12px 34px rgba(26,52,64,0.08);
   -webkit-transform: translateY(0);
   -ms-transform: translateY(0);
@@ -4926,7 +4926,7 @@ nav li a.current,nav li a:hover {
 }
 
 .slot-content:hover {
-  border-color: #bdd4dd;
+  border-color: #a9c8e0;
   box-shadow: 0 18px 42px rgba(26,52,64,0.13);
   -webkit-transform: translateY(-2px);
   -ms-transform: translateY(-2px);
@@ -4938,14 +4938,14 @@ nav li a.current,nav li a:hover {
   font-size: 11px;
   right: 26px;
   top: 24px;
-  color: #6d7f87;
+  color: #586d8c;
   font-weight: 500;
   letter-spacing: 0.04em
 }
 
 .service-slot .slot-content {
-  background: #f4f8f9;
-  border-color: #dbe8ed;
+  background: #f1f6fb;
+  border-color: #d0e1f0;
   box-shadow: none
 }
 
@@ -4958,7 +4958,7 @@ nav li a.current,nav li a:hover {
 }
 
 .service-description {
-  color: #5d717a;
+  color: #44597a;
   margin-top: 12px
 }
 
@@ -4966,11 +4966,11 @@ nav li a.current,nav li a:hover {
   margin: 0;
   padding: 40px 15px 0;
   text-align: center;
-  color: #5d717a
+  color: #44597a
 }
 
 .slot-description {
-  color: #5d717a;
+  color: #44597a;
   margin: 8px 0 0
 }
 
@@ -4979,15 +4979,15 @@ nav li a.current,nav li a:hover {
 }
 
 .modal-presentations {
-  background: #f4f8f9;
-  border: 1px solid #dbe8ed;
+  background: #f1f6fb;
+  border: 1px solid #d0e1f0;
   border-radius: 8px;
   margin-top: 24px;
   padding: 22px 24px
 }
 
 .modal-presentations h5 {
-  color: #1a3440;
+  color: #00145c;
   font-size: 20px;
   font-weight: 400;
   margin: 0 0 18px
@@ -5018,7 +5018,7 @@ nav li a.current,nav li a:hover {
 }
 
 .modal-presentation-copy {
-  color: #1a3440;
+  color: #00145c;
   font-size: 12px;
   font-weight: 300;
   line-height: 1;
@@ -5026,7 +5026,7 @@ nav li a.current,nav li a:hover {
 }
 
 .modal-presentation-copy span {
-  color: #5d717a;
+  color: #44597a;
   display: block;
   font-size: 17px;
   font-weight: 500;
@@ -6164,7 +6164,7 @@ nav li a.current,nav li a:hover {
   }
 
   nav li a.current,nav li a:hover {
-    color: #03a9f4
+    color: #00659d
   }
 
   .top-header.after-scroll nav li a {
@@ -6172,7 +6172,7 @@ nav li a.current,nav li a:hover {
   }
 
   .top-header.after-scroll nav li a.current,.top-header.after-scroll nav li a:hover {
-    color: #03a9f4
+    color: #00659d
   }
 
   .top-section-hero .jumbotron {
@@ -6628,7 +6628,7 @@ nav li a.current,nav li a:hover {
   .slot-content {
     padding-bottom: 20px;
     min-height: 90px;
-    border-right: 1px solid #e2ebef;
+    border-right: 1px solid #d6e4f1;
     border-top-width: 4px;
     border-top-style: solid
   }
@@ -6832,9 +6832,9 @@ nav li a.current,nav li a:hover {
   min-height: 0;
   padding: 18px 15px;
   background: #ffcf00;
-  color: #1a3440;
+  color: #00145c;
   text-align: center;
-  border-bottom: 4px solid #1a3440
+  border-bottom: 4px solid #00145c
 }
 
 .notice-banner .content-wrapper {
@@ -6859,14 +6859,14 @@ nav li a.current,nav li a:hover {
 }
 
 .notice-banner a {
-  color: #1a3440;
+  color: #00145c;
   font-weight: 700;
   text-decoration: underline
 }
 
 .notice-banner-archive {
   padding: 10px 15px;
-  background: #1a3440;
+  background: #00145c;
   color: #fff;
   border-bottom: 0
 }

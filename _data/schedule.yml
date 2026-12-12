@@ -6,7 +6,7 @@
   dateReadable: "Thu, July 15"
   dateVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
   tracks:
-    - {title: "Programme", color: "#206a87"}
+    - {title: "Programme", color: "#00659d"}
   timeslots:
     - {startTime: "8:30", sessionIds: [001]}
     - {startTime: "9:00", sessionIds: [010]}
@@ -27,7 +27,7 @@
   dateReadable: "Fri, July 16"
   dateVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
   tracks:
-    - {title: "Programme", color: "#206a87"}
+    - {title: "Programme", color: "#00659d"}
   timeslots:
     - {startTime: "8:30", sessionIds: [030]}
     - {startTime: "8:35", sessionIds: [031]}
@@ -45,6 +45,6 @@
   dateReadable: "Sat, July 17"
   dateVenue: "Venue to be announced"
   tracks:
-    - {title: "Programme", color: "#206a87"}
+    - {title: "Programme", color: "#00659d"}
   timeslots:
     - {startTime: "8:30", endTime: "17:00", sessionIds: [040]}

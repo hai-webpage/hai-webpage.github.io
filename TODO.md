@@ -63,11 +63,7 @@ Chinese search engines.
       or the page stays hidden from search engines (and remove `sitemap: false` so it is
       listed in the sitemap).
 - [ ] Replace the hero and share images if new artwork is made.
-- [ ] **Waiting on the 2027 masthead** (REMIND RICARDO). Once available, replace
-      `HAI26 Website Masthead.png` in `img/sections-background/`, and update the
-      references: `socialImage` (og:image / twitter:card, `_config.yml`) and the
-      `image:` front matter in `404.html` and the coming-soon pages. Then refresh
-      link previews.
+- [x] 2027 masthead installed (`HAI27-masthead.jpg` hero, `HAI27-share.jpg` 1200x630 share image). Refresh link previews after deploy.
 
 ## Housekeeping
 - [x] Old 2026 paths: `/programme/`, `/speakers/`, `/pitch/`, `/poster/` show "coming soon"

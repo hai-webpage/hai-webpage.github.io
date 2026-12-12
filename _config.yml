@@ -36,7 +36,7 @@ organizerLogo: "/img/seo/ASTAR_IAIC_Horizontal_Logo_RGB.png"
 organizerLink: "http://www.a-star.edu.sg/iaic"
 
 # Head
-socialImage: "/img/sections-background/HAI26 Website Masthead.png"
+socialImage: "/img/sections-background/HAI27-share.jpg"
 metaKeywords: "event, hai, healthcare, ai, singapore, medtech, digital, innovation"
 
 # Documents
@@ -56,7 +56,7 @@ rightNavigationButtons:
  - {permalink: "/sponsor/", text: "Become a sponsor"}
 
 # Hero Block
-heroImage: "HAI26 Website Masthead.png"
+heroImage: "HAI27-masthead.jpg"
 heroTitle: "4th Annual<br>Healthcare AI Symposium<br>2027"
 eventVenue: "Grand Ballroom, Grand Copthorne Waterfront Hotel"
 eventDate: "Singapore, 15-17 July 2027"

@@ -47,7 +47,6 @@ c4sponsorsUrl: "/sponsor/"
 navigationLinks:
  - {permalink: "/", text: "Home"}
  - {permalink: "/programme/", text: "Programme"}
- - {permalink: "/poster/", text: "Posters"}
  - {permalink: "/sponsor/", text: "Sponsor"}
  - {link: "https://2026.healthsymposium.ai", text: "HAI 2026"}
  - {link: "https://yimingqian889.wixsite.com/ai-health-innovation", text: "HAI 2025"}

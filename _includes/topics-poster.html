@@ -1,0 +1,22 @@
+<!-- Begin Poster Topics Section -->
+<section id="topics-poster" class="about">
+    <div class="content-wrapper">
+        <div class="col-lg-8 col-lg-offset-2">
+            <h4>{{ site.posterTopicsTitle }}</h4>
+
+            <div class="row about-details">
+                {% for topic in site.posterTopicsRows %}
+                <div class="col-md-4 col-sm-6 col-xs-12">
+                    <h6><b>{{ forloop.index }}. {{ topic.title }}</b></h6>
+                    <p>{{ topic.details }}</p>
+                </div>
+                {% assign checkSm = forloop.index | modulo:2 %}
+                {% if checkSm == 0 %} <div class="clearfix visible-sm"></div> {% endif %}
+                {% assign checkMd = forloop.index | modulo:3 %}
+                {% if checkMd == 0 %} <div class="clearfix visible-md visible-lg"></div> {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End Poster Topics Section -->

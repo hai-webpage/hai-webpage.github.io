@@ -47,6 +47,7 @@ c4sponsorsUrl: "/sponsor/"
 navigationLinks:
  - {permalink: "/", text: "Home"}
  - {permalink: "/programme/", text: "Programme"}
+ - {permalink: "/poster/", text: "Posters"}
  - {permalink: "/sponsor/", text: "Sponsor"}
  - {link: "https://2026.healthsymposium.ai", text: "HAI 2026"}
  - {link: "https://yimingqian889.wixsite.com/ai-health-innovation", text: "HAI 2025"}
@@ -111,3 +112,42 @@ sponsorEnquirySubtitle: "Shape the Future of Healthcare AI"
 sponsorEnquiryDescription: "Connect with innovators driving healthcare transformation"
 sponsorEnquiryButton: "Request sponsorship details"
 sponsorEnquiryImage: "highlights.jpg"
+
+# Poster (call for posters)
+posterTitle: "HAI 2027 Call for Posters"
+posterUrl: "https://form.gov.sg/6b3211ccb36fba89ade63d92"
+posterButtonText: "Submit your poster"
+posterTheme: "From Lifespan to Healthspan: Advancing Healthy Longevity with AI"
+posterDescription: "We invite students and researchers to submit posters presenting their work aligned with the theme<br><br>“<b>From Lifespan to Healthspan: Advancing Healthy Longevity with AI</b>”.<br><br>This is an opportunity to share your research and engage with researchers, clinicians and industry leaders at HAI 2027, 15–17 July 2027, Singapore.<br><br>Submit a one-page abstract using the <a href=\"https://www.ieee.org/conferences/publishing/templates\" target=\"_blank\">IEEE template</a>."
+
+posterTopicsTitle: "Invited Topics"
+posterTopicsRows:
+ - {title: "AI for Healthy Longevity", details: "Ageing, prevention, healthspan, population health"}
+ - {title: "AI-Powered Diagnostics and Smart MedTech", details: "Imaging, disease detection, intelligent devices"}
+ - {title: "Self-Improving AI, Scientific Agents, and Accelerated Discovery", details: "Foundation models, scientific agents"}
+ - {title: "Assurance, Guardrails, and Reliability for Healthcare AI", details: "Safety, reliability, explainability, fairness, privacy"}
+ - {title: "Robotics and Physical AI for Ageing Well", details: "Rehabilitation, elderly care, healthcare robotics"}
+ - {title: "Clinically Grounded AI with Local Context for Real-World Impact", details: "Decision support, personalised medicine, hospital operations"}
+
+posterDatesTitle: "Important Dates"
+posterDatesBlockImage: "important-dates.jpg"
+posterDatesRows:
+ - {title: "Abstract Submission Deadline", date: "1 March 2027"}
+ - {title: "Notification of Acceptance", date: "14 May 2027"}
+ - {title: "Presenter Registration Deadline", date: "31 May 2027"}
+ - {title: "Final Poster Ready", date: "25 June 2027"}
+ - {title: "Poster Sessions", date: "15–16 July 2027"}
+
+posterPrizesTitle: "Attractive Cash Prizes"
+posterPrizesBlockImage: "prizes.jpg"
+posterPrizesRows:
+ - {title: "Grand Prize", prize: "SGD 3,000"}
+ - {title: "Second Place", prize: "SGD 2,000"}
+ - {title: "Third Place", prize: "SGD 1,000"}
+
+posterFaqRows:
+ - {title: "Eligibility", details: "Students and researchers from all backgrounds (engineering, computer science, biomedical sciences, public health, medicine, and related fields) are encouraged to submit. Collaborative and interdisciplinary projects are highly encouraged."}
+ - {title: "Submission Guidelines", details: "Please submit a <b>one-page research summary</b> using the IEEE conference format (see example templates at <a href=\"https://www.ieee.org/conferences/publishing/templates\" target=\"_blank\">https://www.ieee.org/conferences/publishing/templates</a>)."}
+ - {title: "Evaluation", details: "Submissions will be evaluated based on scholarly merit, clarity, innovation, methodological rigor, and potential impact in healthcare applications. Accepted posters will be presented during the dedicated poster sessions at HAI 2027."}
+ - {title: "Important Dates", details: "Abstract submission deadline: <b>1 March 2027</b><br>Notification of acceptance: <b>14 May 2027</b><br>Presenter registration deadline: <b>31 May 2027</b><br>Final poster ready: <b>25 June 2027</b><br>Poster sessions: <b>15–16 July 2027</b>"}
+ - {title: "Publication of Research Summaries", details: "Accepted one-page research summaries will be <b>hosted on the HAI website after the symposium</b> to showcase the latest research in Healthcare AI."}

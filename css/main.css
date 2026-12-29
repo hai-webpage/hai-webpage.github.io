@@ -2740,6 +2740,40 @@ time {
   margin-bottom: 15px
 }
 
+.dates-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center
+}
+
+.dates-row:before,
+.dates-row:after {
+  display: none
+}
+
+.dates-item {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0 10px
+}
+
+.dates-row .dates-item p {
+  margin-top: auto
+}
+
+@media (max-width: 991px) {
+  .dates-row .dates-item p {
+    margin-top: 10px
+  }
+
+  .dates-item {
+    flex: 0 0 100%
+  }
+}
+
 .slider {
   padding: 0
 }

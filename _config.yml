@@ -133,8 +133,8 @@ posterDatesTitle: "Important Dates"
 posterDatesBlockImage: "important-dates.jpg"
 posterDatesRows:
  - {title: "Abstract Submission Deadline", date: "1 March 2027"}
- - {title: "Notification of Acceptance", date: "14 May 2027"}
- - {title: "Presenter Registration Deadline", date: "31 May 2027"}
+ - {title: "Notification of Acceptance", date: "3 May 2027"}
+ - {title: "Presenter Registration Deadline", date: "14 May 2027"}
  - {title: "Final Poster Ready", date: "25 June 2027"}
  - {title: "Poster Sessions", date: "15–16 July 2027"}
 
